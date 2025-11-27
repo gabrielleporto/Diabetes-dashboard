@@ -18,3 +18,5 @@ O que foi desenvolvido:
     Sobrepeso/obesidade
     Dieta ruim
     Sedentarismo ou atividade insuficiente
+
+Dashboard disponível no link a seguir: https://app.powerbi.com/view?r=eyJrIjoiYjBjYzQ4ZDItNDFjZC00ZDI3LWI5MDctMjk0MDNlYTNiNmY3IiwidCI6ImUxNjYwZjZjLTcwYjItNDNlZS04MmNhLTdjN2UxM2YwZTViZSJ9 
